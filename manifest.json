@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Chapter Flex Fix",
+  "version": "1.0.0",
+  "description": "Sets flex-basis:auto on .ytp-chapter-container on youtube.com",
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "run_at": "document_start",
+      "css": ["styles.css"],
+      "js": ["content.js"]
+    }
+  ]
+}
